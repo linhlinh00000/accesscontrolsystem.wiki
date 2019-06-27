@@ -7,4 +7,4 @@ The reason I say that is because the more I try to split, the more opportunities
 
 After reading my story above, I hope I can somehow inspire you to be stronger and get motivated. By the way, you can follow my personal blog at [Linkasperseo](https://sites.google.com/site/linkasperseo/) - I am honored to share all the best experiences for you. I hope you enjoy catching up with my news!
 
-Moreover, you can view my profile by following me on: [Facebook](https://www.facebook.com/linhcasper) - [Twitter](https://twitter.com/AmazingIceFire) - [Linkein](https://www.linkedin.com/in/linh-linh-91447b13a/) - [Instagram](https://www.instagram.com/icefiremonkey92/)
+Moreover, you can view my profile by following me on: [Facebook](https://www.facebook.com/linhcasper) - [Twitter](https://twitter.com/AmazingIceFire) - [Linkedin](https://www.linkedin.com/in/linh-linh-91447b13a/) - [Instagram](https://www.instagram.com/icefiremonkey92/)
